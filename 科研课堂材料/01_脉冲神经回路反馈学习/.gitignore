@@ -1,0 +1,72 @@
+# Build directories
+/net_package/build*/
+/net_package/cmake-build*/
+/build*/
+/cmake-build*/
+
+# Simulation outputs
+/total_model_matlab_strict_outputs/
+/net_package/total_model_matlab_strict_outputs/
+
+# Compiler and linker outputs
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+*.exp
+*.ilk
+*.idb
+*.ipdb
+*.iobj
+*.o
+*.a
+*.so
+
+# CMake / build system byproducts
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile
+CTestTestfile.cmake
+
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.VC.db
+*.VC.opendb
+
+# Runtime logs and generated tables
+monitor.txt
+spikes.txt
+joint_state.tsv
+population_spikes.tsv
+window_counts.tsv
+weights.txt
+weights_final.txt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+*.orig
+
+# Project-specific large / generated artifacts
+/backup_before_paper_repro_20261107/
+/backup_before_strict_paper_repro_20261107/
+/backup_strict_repro_20261108/
+/out/
+/tutorial_output/
+/paper_repro_out/
+/run_oneclick/
+v1_arm_loop_log.csv
+oneclick_test.*
+inout_test*
+v1_test*
